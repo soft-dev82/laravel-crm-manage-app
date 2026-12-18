@@ -49,7 +49,7 @@ export function ActivitiesList({ activities, isLoading, error }: ActivitiesListP
   }
 
   return (
-    <ul className="divide-y divide-border rounded-xl border border-border px-4">
+    <ul className="divide-y divide-border rounded-xl border border-border p-4">
       {activities.map((activity) => (
         <ActivityRow key={activity.id} activity={activity} />
       ))}

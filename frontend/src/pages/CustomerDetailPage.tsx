@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { ArrowLeft, Building2, Plus } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Card, CardAction, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Skeleton } from '@/components/ui/skeleton'
 import { NotesList } from '@/components/customers/NotesList'
 import { AddNoteDialog } from '@/components/customers/AddNoteDialog'
@@ -55,12 +55,14 @@ function CustomerDetailSkeleton() {
       </div>
 
       <Card>
-        <CardHeader className="flex-row items-center justify-between">
+        <CardHeader>
           <div className="space-y-2">
             <Skeleton className="h-5 w-24" />
             <Skeleton className="h-4 w-48" />
           </div>
-          <Skeleton className="h-7 w-24" />
+          <CardAction>
+            <Skeleton className="h-7 w-24" />
+          </CardAction>
         </CardHeader>
         <CardContent className="space-y-4">
           {Array.from({ length: 3 }).map((_, index) => (
@@ -172,15 +174,15 @@ export function CustomerDetailPage() {
           </div>
 
           <Card>
-            <CardHeader className="flex-row items-center justify-between">
-              <div>
-                <CardTitle>Notes</CardTitle>
-                <CardDescription>Internal notes for this customer.</CardDescription>
-              </div>
-              <Button size="sm" onClick={() => setIsAddNoteOpen(true)}>
-                <Plus className="size-4" />
-                Add Note
-              </Button>
+            <CardHeader>
+              <CardTitle>Notes</CardTitle>
+              <CardDescription>Internal notes for this customer.</CardDescription>
+              <CardAction>
+                <Button size="sm" onClick={() => setIsAddNoteOpen(true)}>
+                  <Plus className="size-4" />
+                  Add Note
+                </Button>
+              </CardAction>
             </CardHeader>
             <CardContent>
               <NotesList

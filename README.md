@@ -326,23 +326,23 @@ The frontend is not currently containerized — run it locally with `npm run dev
 
 ## Screenshots
 
-> Screenshots will be added here. Place image files under `docs/screenshots/` and reference them below.
+Captured from a local run against seeded demo data, signed in as the **Admin** demo account. Images live in `docs/screenshots/`.
 
 | Login | Dashboard |
 |---|---|
-| _(placeholder)_ | _(placeholder)_ |
+| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
 
 | Leads | Lead Detail |
 |---|---|
-| _(placeholder)_ | _(placeholder)_ |
+| ![Leads](docs/screenshots/leads.png) | ![Lead Detail](docs/screenshots/lead-detail.png) |
 
 | Customers | Customer Detail |
 |---|---|
-| _(placeholder)_ | _(placeholder)_ |
+| ![Customers](docs/screenshots/customers.png) | ![Customer Detail](docs/screenshots/customer-detail.png) |
 
 | Tasks | Activities |
 |---|---|
-| _(placeholder)_ | _(placeholder)_ |
+| ![Tasks](docs/screenshots/tasks.png) | ![Activities](docs/screenshots/activities.png) |
 
 ---
 
